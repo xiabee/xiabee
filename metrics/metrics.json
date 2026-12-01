@@ -1,26 +1,22 @@
 {
-  "generatedAt": "2026-11-30T00:58:13Z",
+  "generatedAt": "2026-12-01T08:47:00Z",
   "timezone": "Asia/Shanghai",
   "scope": "public+private",
   "user": "xiabee",
   "overview": {
-    "commits": 10452,
-    "totalContributions": 14196,
-    "activeDays": 160,
+    "commits": 10492,
+    "totalContributions": 14245,
+    "activeDays": 162,
     "repositoriesTouched": 28,
-    "additions": 2301367,
-    "deletions": 512696
+    "additions": 2311546,
+    "deletions": 513826
   },
   "last90Days": {
-    "commits": 9498,
-    "totalContributions": 11997,
-    "activeDays": 77
+    "commits": 9459,
+    "totalContributions": 11951,
+    "activeDays": 78
   },
   "monthly": [
-    {
-      "month": "2025-11",
-      "count": 0
-    },
     {
       "month": "2025-12",
       "count": 0
@@ -67,14 +63,14 @@
     },
     {
       "month": "2026-11",
-      "count": 299
+      "count": 329
+    },
+    {
+      "month": "2026-12",
+      "count": 19
     }
   ],
   "calendar": [
-    {
-      "date": "2025-11-30",
-      "count": 0
-    },
     {
       "date": "2025-12-01",
       "count": 0
@@ -1517,11 +1513,11 @@
     },
     {
       "date": "2026-11-26",
-      "count": 4
+      "count": 9
     },
     {
       "date": "2026-11-27",
-      "count": 0
+      "count": 10
     },
     {
       "date": "2026-11-28",
@@ -1533,14 +1529,18 @@
     },
     {
       "date": "2026-11-30",
-      "count": 2
+      "count": 17
+    },
+    {
+      "date": "2026-12-01",
+      "count": 19
     }
   ],
   "languages": {
     "allTime": [
       {
         "name": "Go",
-        "percent": 62.2
+        "percent": 62.4
       },
       {
         "name": "Rust",
@@ -1548,11 +1548,11 @@
       },
       {
         "name": "TypeScript",
-        "percent": 7.5
+        "percent": 7.4
       },
       {
         "name": "Python",
-        "percent": 7.1
+        "percent": 7
       },
       {
         "name": "Shell",
@@ -1570,11 +1570,11 @@
     "recent": [
       {
         "name": "Go",
-        "percent": 69.9
+        "percent": 70
       },
       {
         "name": "Rust",
-        "percent": 9.6
+        "percent": 9.7
       },
       {
         "name": "Shell",
@@ -1582,11 +1582,11 @@
       },
       {
         "name": "TypeScript",
-        "percent": 6
+        "percent": 5.9
       },
       {
         "name": "JavaScript",
-        "percent": 4.7
+        "percent": 4.8
       },
       {
         "name": "PowerShell",
@@ -1620,14 +1620,14 @@
         51,
         50,
         40,
-        28,
-        10,
+        31,
+        12,
         25,
         50,
         55,
-        50,
+        59,
         22,
-        25,
+        26,
         21,
         21,
         36,
@@ -1642,14 +1642,14 @@
         54,
         25,
         14,
-        34,
-        110,
+        35,
+        111,
         54,
         53,
         65,
-        54,
-        43,
-        59,
+        55,
+        45,
+        64,
         67,
         35,
         34,
@@ -1703,8 +1703,8 @@
         4,
         44,
         33,
-        17,
-        17,
+        20,
+        19,
         25,
         21,
         18,
@@ -1720,14 +1720,14 @@
         96,
         53,
         48,
-        72,
-        25,
+        73,
         27,
-        15,
+        28,
+        18,
         8,
         11,
+        12,
         10,
-        9,
         11,
         13,
         5,
