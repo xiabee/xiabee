@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-02T15:22:01Z",
+  "generatedAt": "2026-12-03T20:01:31Z",
   "timezone": "Asia/Shanghai",
   "scope": "public+private",
   "user": "xiabee",
   "overview": {
-    "commits": 10499,
-    "totalContributions": 14262,
-    "activeDays": 163,
+    "commits": 10504,
+    "totalContributions": 14275,
+    "activeDays": 164,
     "repositoriesTouched": 28,
-    "additions": 2313534,
-    "deletions": 514222
+    "additions": 2315080,
+    "deletions": 514435
   },
   "last90Days": {
-    "commits": 9454,
-    "totalContributions": 11896,
+    "commits": 9450,
+    "totalContributions": 11888,
     "activeDays": 78
   },
   "monthly": [
@@ -67,14 +67,10 @@
     },
     {
       "month": "2026-12",
-      "count": 36
+      "count": 49
     }
   ],
   "calendar": [
-    {
-      "date": "2025-12-02",
-      "count": 0
-    },
     {
       "date": "2025-12-03",
       "count": 0
@@ -1534,13 +1530,17 @@
     {
       "date": "2026-12-02",
       "count": 14
+    },
+    {
+      "date": "2026-12-03",
+      "count": 13
     }
   ],
   "languages": {
     "allTime": [
       {
         "name": "Go",
-        "percent": 62.3
+        "percent": 62.4
       },
       {
         "name": "Rust",
@@ -1700,10 +1700,10 @@
         36,
         45,
         12,
-        4,
-        44,
+        5,
+        46,
         33,
-        20,
+        22,
         19,
         25,
         21,
