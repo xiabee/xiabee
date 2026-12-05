@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-03T20:01:31Z",
+  "generatedAt": "2026-12-05T01:27:50Z",
   "timezone": "Asia/Shanghai",
   "scope": "public+private",
   "user": "xiabee",
   "overview": {
     "commits": 10504,
-    "totalContributions": 14275,
-    "activeDays": 164,
+    "totalContributions": 14289,
+    "activeDays": 166,
     "repositoriesTouched": 28,
-    "additions": 2315080,
-    "deletions": 514435
+    "additions": 2321305,
+    "deletions": 514687
   },
   "last90Days": {
-    "commits": 9450,
-    "totalContributions": 11888,
+    "commits": 9289,
+    "totalContributions": 11673,
     "activeDays": 78
   },
   "monthly": [
@@ -67,18 +67,10 @@
     },
     {
       "month": "2026-12",
-      "count": 49
+      "count": 63
     }
   ],
   "calendar": [
-    {
-      "date": "2025-12-03",
-      "count": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0
-    },
     {
       "date": "2025-12-05",
       "count": 0
@@ -1534,13 +1526,21 @@
     {
       "date": "2026-12-03",
       "count": 13
+    },
+    {
+      "date": "2026-12-04",
+      "count": 12
+    },
+    {
+      "date": "2026-12-05",
+      "count": 2
     }
   ],
   "languages": {
     "allTime": [
       {
         "name": "Go",
-        "percent": 62.4
+        "percent": 62.2
       },
       {
         "name": "Rust",
@@ -1552,7 +1552,7 @@
       },
       {
         "name": "Python",
-        "percent": 7
+        "percent": 7.3
       },
       {
         "name": "Shell",
@@ -1570,11 +1570,11 @@
     "recent": [
       {
         "name": "Go",
-        "percent": 69.9
+        "percent": 70.1
       },
       {
         "name": "Rust",
-        "percent": 9.7
+        "percent": 9.6
       },
       {
         "name": "Shell",
@@ -1586,7 +1586,7 @@
       },
       {
         "name": "JavaScript",
-        "percent": 4.8
+        "percent": 4.7
       },
       {
         "name": "PowerShell",
