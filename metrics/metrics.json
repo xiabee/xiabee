@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-06T00:40:36Z",
+  "generatedAt": "2026-12-07T00:47:44Z",
   "timezone": "Asia/Shanghai",
   "scope": "public+private",
   "user": "xiabee",
   "overview": {
     "commits": 10504,
-    "totalContributions": 14294,
+    "totalContributions": 14300,
     "activeDays": 167,
     "repositoriesTouched": 28,
-    "additions": 2322842,
-    "deletions": 514742
+    "additions": 2323824,
+    "deletions": 514773
   },
   "last90Days": {
-    "commits": 9052,
-    "totalContributions": 11382,
-    "activeDays": 78
+    "commits": 8903,
+    "totalContributions": 11128,
+    "activeDays": 77
   },
   "monthly": [
     {
@@ -67,7 +67,7 @@
     },
     {
       "month": "2026-12",
-      "count": 68
+      "count": 74
     }
   ],
   "calendar": [
@@ -1529,7 +1529,11 @@
     },
     {
       "date": "2026-12-06",
-      "count": 2
+      "count": 8
+    },
+    {
+      "date": "2026-12-07",
+      "count": 0
     }
   ],
   "languages": {
@@ -1574,7 +1578,7 @@
       },
       {
         "name": "Shell",
-        "percent": 6.1
+        "percent": 6.2
       },
       {
         "name": "TypeScript",
