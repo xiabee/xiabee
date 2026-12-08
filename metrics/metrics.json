@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-07T00:47:44Z",
+  "generatedAt": "2026-12-08T06:18:39Z",
   "timezone": "Asia/Shanghai",
   "scope": "public+private",
   "user": "xiabee",
   "overview": {
-    "commits": 10504,
-    "totalContributions": 14300,
-    "activeDays": 167,
+    "commits": 10508,
+    "totalContributions": 14337,
+    "activeDays": 169,
     "repositoriesTouched": 28,
-    "additions": 2323824,
-    "deletions": 514773
+    "additions": 2328901,
+    "deletions": 515437
   },
   "last90Days": {
-    "commits": 8903,
-    "totalContributions": 11128,
-    "activeDays": 77
+    "commits": 8359,
+    "totalContributions": 10650,
+    "activeDays": 78
   },
   "monthly": [
     {
@@ -67,14 +67,10 @@
     },
     {
       "month": "2026-12",
-      "count": 74
+      "count": 111
     }
   ],
   "calendar": [
-    {
-      "date": "2025-12-07",
-      "count": 0
-    },
     {
       "date": "2025-12-08",
       "count": 0
@@ -1533,14 +1529,18 @@
     },
     {
       "date": "2026-12-07",
-      "count": 0
+      "count": 17
+    },
+    {
+      "date": "2026-12-08",
+      "count": 20
     }
   ],
   "languages": {
     "allTime": [
       {
         "name": "Go",
-        "percent": 62.2
+        "percent": 62.1
       },
       {
         "name": "Rust",
@@ -1564,17 +1564,17 @@
       },
       {
         "name": "Other",
-        "percent": 3.5
+        "percent": 3.4
       }
     ],
     "recent": [
       {
         "name": "Go",
-        "percent": 70.4
+        "percent": 70.7
       },
       {
         "name": "Rust",
-        "percent": 9.3
+        "percent": 9.2
       },
       {
         "name": "Shell",
@@ -1586,7 +1586,7 @@
       },
       {
         "name": "JavaScript",
-        "percent": 4.7
+        "percent": 4.6
       },
       {
         "name": "PowerShell",
@@ -1594,7 +1594,7 @@
       },
       {
         "name": "Other",
-        "percent": 1.7
+        "percent": 1.6
       }
     ]
   },
@@ -1622,8 +1622,8 @@
         40,
         31,
         12,
-        25,
-        50,
+        26,
+        51,
         55,
         59,
         22,
@@ -1644,7 +1644,7 @@
         14,
         35,
         111,
-        54,
+        56,
         53,
         65,
         55,
