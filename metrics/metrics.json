@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-13T07:48:34Z",
+  "generatedAt": "2026-12-14T08:23:21Z",
   "timezone": "Asia/Shanghai",
   "scope": "public+private",
   "user": "xiabee",
   "overview": {
-    "commits": 9955,
-    "totalContributions": 13758,
-    "activeDays": 169,
+    "commits": 9956,
+    "totalContributions": 13760,
+    "activeDays": 170,
     "repositoriesTouched": 27,
-    "additions": 2233229,
-    "deletions": 492799
+    "additions": 1955110,
+    "deletions": 456095
   },
   "last90Days": {
-    "commits": 5983,
-    "totalContributions": 8028,
+    "commits": 5775,
+    "totalContributions": 7822,
     "activeDays": 74
   },
   "monthly": [
@@ -67,7 +67,7 @@
     },
     {
       "month": "2026-12",
-      "count": 175
+      "count": 177
     }
   ],
   "calendar": [
@@ -1530,6 +1530,10 @@
     {
       "date": "2026-12-13",
       "count": 6
+    },
+    {
+      "date": "2026-12-14",
+      "count": 2
     }
   ],
   "languages": {
@@ -1574,15 +1578,15 @@
       },
       {
         "name": "TypeScript",
-        "percent": 6.4
+        "percent": 6.6
       },
       {
         "name": "Shell",
-        "percent": 6.4
+        "percent": 6.3
       },
       {
         "name": "JavaScript",
-        "percent": 4.1
+        "percent": 4.2
       },
       {
         "name": "PowerShell",
@@ -1615,7 +1619,7 @@
         77,
         44,
         40,
-        35,
+        36,
         25,
         10,
         25,
