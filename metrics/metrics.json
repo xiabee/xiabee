@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-15T14:30:43Z",
+  "generatedAt": "2026-12-16T08:51:58Z",
   "timezone": "Asia/Shanghai",
   "scope": "public+private",
   "user": "xiabee",
   "overview": {
     "commits": 9866,
-    "totalContributions": 13665,
-    "activeDays": 168,
+    "totalContributions": 13668,
+    "activeDays": 169,
     "repositoriesTouched": 27,
-    "additions": 2171634,
-    "deletions": 486695
+    "additions": 2172102,
+    "deletions": 486772
   },
   "last90Days": {
-    "commits": 5677,
-    "totalContributions": 7706,
+    "commits": 5391,
+    "totalContributions": 7363,
     "activeDays": 74
   },
   "monthly": [
@@ -67,14 +67,10 @@
     },
     {
       "month": "2026-12",
-      "count": 191
+      "count": 194
     }
   ],
   "calendar": [
-    {
-      "date": "2025-12-15",
-      "count": 0
-    },
     {
       "date": "2025-12-16",
       "count": 0
@@ -1534,6 +1530,10 @@
     {
       "date": "2026-12-15",
       "count": 11
+    },
+    {
+      "date": "2026-12-16",
+      "count": 3
     }
   ],
   "languages": {
@@ -1570,15 +1570,15 @@
     "recent": [
       {
         "name": "Go",
-        "percent": 69.7
+        "percent": 69.6
       },
       {
         "name": "Rust",
-        "percent": 9.7
+        "percent": 9.6
       },
       {
         "name": "TypeScript",
-        "percent": 6.6
+        "percent": 6.8
       },
       {
         "name": "Shell",
@@ -1594,7 +1594,7 @@
       },
       {
         "name": "Other",
-        "percent": 1.8
+        "percent": 1.7
       }
     ]
   },
