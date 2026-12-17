@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-17T00:40:34Z",
+  "generatedAt": "2026-12-17T22:37:08Z",
   "timezone": "Asia/Shanghai",
   "scope": "public+private",
   "user": "xiabee",
   "overview": {
     "commits": 9866,
-    "totalContributions": 13669,
-    "activeDays": 169,
+    "totalContributions": 13672,
+    "activeDays": 170,
     "repositoriesTouched": 27,
-    "additions": 2172185,
-    "deletions": 486782
+    "additions": 2172403,
+    "deletions": 486871
   },
   "last90Days": {
-    "commits": 5079,
-    "totalContributions": 6985,
-    "activeDays": 73
+    "commits": 5009,
+    "totalContributions": 6988,
+    "activeDays": 74
   },
   "monthly": [
     {
@@ -67,7 +67,7 @@
     },
     {
       "month": "2026-12",
-      "count": 195
+      "count": 198
     }
   ],
   "calendar": [
@@ -1533,7 +1533,7 @@
     },
     {
       "date": "2026-12-17",
-      "count": 0
+      "count": 3
     }
   ],
   "languages": {
@@ -1570,11 +1570,11 @@
     "recent": [
       {
         "name": "Go",
-        "percent": 69.8
+        "percent": 69.7
       },
       {
         "name": "Rust",
-        "percent": 9.4
+        "percent": 9.5
       },
       {
         "name": "TypeScript",
