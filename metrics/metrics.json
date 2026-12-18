@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-17T22:37:08Z",
+  "generatedAt": "2026-12-18T22:33:02Z",
   "timezone": "Asia/Shanghai",
   "scope": "public+private",
   "user": "xiabee",
   "overview": {
     "commits": 9866,
-    "totalContributions": 13672,
-    "activeDays": 170,
+    "totalContributions": 13674,
+    "activeDays": 171,
     "repositoriesTouched": 27,
-    "additions": 2172403,
-    "deletions": 486871
+    "additions": 2174269,
+    "deletions": 487552
   },
   "last90Days": {
     "commits": 5009,
-    "totalContributions": 6988,
+    "totalContributions": 6939,
     "activeDays": 74
   },
   "monthly": [
@@ -67,14 +67,10 @@
     },
     {
       "month": "2026-12",
-      "count": 198
+      "count": 200
     }
   ],
   "calendar": [
-    {
-      "date": "2025-12-17",
-      "count": 0
-    },
     {
       "date": "2025-12-18",
       "count": 0
@@ -1534,6 +1530,10 @@
     {
       "date": "2026-12-17",
       "count": 3
+    },
+    {
+      "date": "2026-12-18",
+      "count": 2
     }
   ],
   "languages": {
