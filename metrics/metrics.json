@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-27T22:43:10Z",
+  "generatedAt": "2026-12-29T02:06:58Z",
   "timezone": "Asia/Shanghai",
   "scope": "public+private",
   "user": "xiabee",
   "overview": {
-    "commits": 8183,
-    "totalContributions": 11797,
-    "activeDays": 170,
+    "commits": 8187,
+    "totalContributions": 11807,
+    "activeDays": 172,
     "repositoriesTouched": 26,
-    "additions": 1901641,
-    "deletions": 452259
+    "additions": 1904310,
+    "deletions": 452538
   },
   "last90Days": {
-    "commits": 2249,
-    "totalContributions": 2842,
+    "commits": 2065,
+    "totalContributions": 2610,
     "activeDays": 68
   },
   "monthly": [
@@ -67,14 +67,10 @@
     },
     {
       "month": "2026-12",
-      "count": 170
+      "count": 180
     }
   ],
   "calendar": [
-    {
-      "date": "2025-12-28",
-      "count": 0
-    },
     {
       "date": "2025-12-29",
       "count": 0
@@ -1530,21 +1526,29 @@
     {
       "date": "2026-12-27",
       "count": 1
+    },
+    {
+      "date": "2026-12-28",
+      "count": 9
+    },
+    {
+      "date": "2026-12-29",
+      "count": 1
     }
   ],
   "languages": {
     "allTime": [
       {
         "name": "Go",
-        "percent": 55.6
+        "percent": 55.7
       },
       {
         "name": "Rust",
-        "percent": 10.6
+        "percent": 10.5
       },
       {
         "name": "Python",
-        "percent": 9.9
+        "percent": 10
       },
       {
         "name": "TypeScript",
@@ -1552,7 +1556,7 @@
       },
       {
         "name": "Shell",
-        "percent": 7.5
+        "percent": 7.4
       },
       {
         "name": "JavaScript",
@@ -1566,23 +1570,23 @@
     "recent": [
       {
         "name": "Go",
-        "percent": 64.4
+        "percent": 64.2
       },
       {
         "name": "Rust",
-        "percent": 13.1
+        "percent": 12.8
       },
       {
         "name": "TypeScript",
-        "percent": 8.6
+        "percent": 8.9
       },
       {
         "name": "Shell",
-        "percent": 6.5
+        "percent": 6.6
       },
       {
         "name": "JavaScript",
-        "percent": 3.3
+        "percent": 3.4
       },
       {
         "name": "PowerShell",
@@ -1625,9 +1629,9 @@
         20,
         24,
         18,
-        17,
+        20,
         32,
-        75
+        76
       ],
       [
         194,
