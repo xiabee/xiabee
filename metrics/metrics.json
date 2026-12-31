@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-31T00:13:31Z",
+  "generatedAt": "2026-12-31T23:56:58Z",
   "timezone": "Asia/Shanghai",
   "scope": "public+private",
   "user": "xiabee",
   "overview": {
-    "commits": 8187,
-    "totalContributions": 11819,
-    "activeDays": 173,
+    "commits": 8216,
+    "totalContributions": 11838,
+    "activeDays": 174,
     "repositoriesTouched": 26,
-    "additions": 1911059,
-    "deletions": 453505
+    "additions": 1928513,
+    "deletions": 457275
   },
   "last90Days": {
-    "commits": 1752,
-    "totalContributions": 2271,
-    "activeDays": 67
+    "commits": 1626,
+    "totalContributions": 2290,
+    "activeDays": 68
   },
   "monthly": [
     {
@@ -67,7 +67,7 @@
     },
     {
       "month": "2026-12",
-      "count": 192
+      "count": 211
     }
   ],
   "calendar": [
@@ -1533,7 +1533,7 @@
     },
     {
       "date": "2026-12-31",
-      "count": 0
+      "count": 19
     }
   ],
   "languages": {
@@ -1556,7 +1556,7 @@
       },
       {
         "name": "Shell",
-        "percent": 7.4
+        "percent": 7.5
       },
       {
         "name": "JavaScript",
@@ -1570,15 +1570,15 @@
     "recent": [
       {
         "name": "Go",
-        "percent": 63.8
+        "percent": 64.2
       },
       {
         "name": "Rust",
-        "percent": 12.8
+        "percent": 12
       },
       {
         "name": "TypeScript",
-        "percent": 9
+        "percent": 9.3
       },
       {
         "name": "Shell",
@@ -1586,7 +1586,7 @@
       },
       {
         "name": "JavaScript",
-        "percent": 3.6
+        "percent": 3.7
       },
       {
         "name": "PowerShell",
@@ -1594,12 +1594,12 @@
       },
       {
         "name": "Other",
-        "percent": 2.1
+        "percent": 2
       }
     ]
   },
   "publicActivity": {
-    "commits": 1180,
+    "commits": 1181,
     "pullRequests": 1,
     "issues": 1,
     "reviews": 0,
@@ -1701,19 +1701,19 @@
         18,
         5,
         3,
-        28,
+        32,
         25,
         14,
-        13,
+        18,
         13,
         18,
         14,
         13,
-        96
+        97
       ],
       [
-        278,
-        221,
+        291,
+        227,
         148,
         120,
         76,
